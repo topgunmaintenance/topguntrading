@@ -52,8 +52,8 @@
     ],
     "telegram": {
         "enabled": true,
-        "token": "8627161782:AAE1koxl-7GZJZLkjAWD-sr1S39xSmJU0v4",
-        "chat_id": "1084128355"
+        "token": "SET_ON_MAC_ONLY",
+        "chat_id": "SET_ON_MAC_ONLY"
     },
     "api_server": {
         "enabled": true,
@@ -61,11 +61,11 @@
         "listen_port": 8080,
         "verbosity": "error",
         "enable_openapi": false,
-        "jwt_secret_key": "1301dca42c50a579095b652c3c206ad419d3b2a01afe5ef5df7a347f5f31c56e",
-        "ws_token": "W1kM1W3EGOVDMR9FKM6OZpa5zin91LoXkQ",
+        "jwt_secret_key": "SET_ON_MAC_ONLY",
+        "ws_token": "SET_ON_MAC_ONLY",
         "CORS_origins": [],
         "username": "Topgun",
-        "password": "Topguntrades2026#!"
+        "password": "SET_ON_MAC_ONLY"
     },
     "bot_name": "freqtrade",
     "initial_state": "running",
